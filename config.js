@@ -10,7 +10,7 @@ window.PRESELL_CONFIG = {
   delayAfterClick: 650,
 
   // TikTok Pixel ID (leave empty if you don't want to load it).
-  tiktokPixelId: '',
+  tiktokPixelId: 'DA1PPTJC77U575JECLL0',
 
   // Presell texts for this language.
   title: 'Verificação de segurança',
